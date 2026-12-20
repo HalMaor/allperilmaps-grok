@@ -1,0 +1,18 @@
+{
+  "model": "grok-4",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "all_peril_maps",
+      "server_url": "https://app.allhailmaps.com/mcp",
+      "allowed_tools": [
+        "api_identity",
+        "address_hit_history",
+        "recent_storm_days",
+        "selected_native_swaths",
+        "view_weather_map"
+      ]
+    }
+  ],
+  "input": "Check 10-year hail and wind Date-of-Loss storm history for 123 Main St, Longwood, FL."
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "all-peril-maps": {
+      "url": "https://app.allhailmaps.com/mcp",
+      "transport": "http"
+    }
+  }
+}

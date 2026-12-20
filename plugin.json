@@ -1,0 +1,21 @@
+{
+  "name": "all-peril-maps",
+  "version": "1.0.0",
+  "description": "50-state V3 hail (0.75\"+), 10-year wind & tornado Date-of-Loss chronology, and storm swath MCP connector for All Hail Maps & All Wind Maps.",
+  "author": {
+    "name": "All Peril Maps LLC",
+    "email": "admin@allhailmaps.com",
+    "url": "https://allhailmaps.com"
+  },
+  "homepage": "https://allhailmaps.com",
+  "license": "MIT",
+  "keywords": [
+    "hail-maps",
+    "wind-maps",
+    "storm-damage",
+    "roofing",
+    "public-adjuster",
+    "insurance-claims",
+    "weather-mcp"
+  ]
+}
